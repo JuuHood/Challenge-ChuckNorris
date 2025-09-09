@@ -1,0 +1,20 @@
+Challenge: Construyendo un API con Express
+
+Objetivo:
+Crear un servidor web con Express que maneje rutas, use middlewares y devuelva respuestas JSON.
+
+requisitos:
+Crear un proyecto Node.js e inicializar package.json
+
+Instalar y configurar Express
+
+Implementar rutas para:
+
+GET / → Devuelve un mensaje de bienvenida
+GET /chuckjokes → Usando la API de Chuck Norris jokes, hacer una petición y mostrar el chiste
+Usar middlewares:
+
+express.json() para parsear JSON
+express.urlencoded({ extended: true }) para datos de formularios
+cors para permitir peticiones de otros dominios
+Bonus: Middleware personalizado para loggear cada petición recibida
